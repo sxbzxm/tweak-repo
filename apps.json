@@ -1,0 +1,13 @@
+{
+  "name": "TelegramCallTweak Source",
+  "identifier": "com.sxbzxm.telegramcalltweak.source",
+  "apps": [
+    {
+      "name": "TelegramCallTweak",
+      "bundleIdentifier": "ph.telegram.telegramcalltweak",
+      "version": "1.1.0",
+      "downloadURL": "https://raw.githubusercontent.com/sxbzxm/tweak-repo/main/ph.telegram.telegramcalltweak_1.1.0_iphoneos-arm.deb",
+      "size": 24000
+    }
+  ]
+}
