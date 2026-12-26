@@ -1,13 +1,24 @@
 {
   "name": "TelegramCallTweak Source",
   "identifier": "com.sxbzxm.telegramcalltweak.source",
+  "subtitle": "Telegram Call Tweak",
+  "description": "TelegramCallTweak source for raising microphone volume in Telegram calls.",
+  "iconURL": "https://raw.githubusercontent.com/sxbzxm/tweak-repo/main/icon.png",
+  "tintColor": "#2A9D8F",
   "apps": [
     {
       "name": "TelegramCallTweak",
       "bundleIdentifier": "ph.telegram.telegramcalltweak",
+      "developerName": "oceanondawave",
+      "subtitle": "Raise mic volume in Telegram calls",
+      "localizedDescription": "A tweak to boost microphone volume and add sidetone in Telegram call.",
+      "iconURL": "https://raw.githubusercontent.com/sxbzxm/tweak-repo/main/icon.png",
+      "tintColor": "#2A9D8F",
       "version": "1.1.0",
+      "versionDate": "2026-12-26",
+      "size": 24000,
       "downloadURL": "https://raw.githubusercontent.com/sxbzxm/tweak-repo/main/ph.telegram.telegramcalltweak_1.1.0_iphoneos-arm.deb",
-      "size": 24000
+      "permissions": []
     }
   ]
 }
